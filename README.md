@@ -7,34 +7,3 @@
 ## Hi there, I'm Sami Yıldız! 
 
 Full-stack software developer with experience in modern web technologies and backend architectures. Combines software engineering fundamentals with practical knowledge in application security and secure coding standards.
-
----
-
-### Technologies & Tools
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,linux,docker,bash,nginx,git,python,django,nodejs,php,cpp,js,postgres,ts,mysql&perline=15" alt="Tech Stack" />
-  </a>
-</p>
-
----
-
-### Let's Connect!
-
-I'm always open to collaborating on interesting projects or discussing new ideas. Feel free to reach out to me!
-
-<p align="left">
-  <a href="mailto:samiylz83@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://linkedin.com/in/sami-yildiz" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://kaggle.com/samiyildiz" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
-  </a>
-  <a href="https://stackoverflow.com/users/29154067" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="Stack Overflow" />
-  </a>
-</p>
